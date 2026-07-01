@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Predictions Ledger — Psychedelic Brief</title>
+<style>
+  :root{
+    --green:#0F2E22;
+    --green-2:#163d2e;
+    --green-3:#1d4c39;
+    --cream:#FAFAF7;
+    --cream-dim:#FAFAF7b3;
+    --cream-faint:#FAFAF766;
+    --coral:#FF5A3C;
+    --grey:#8a978f;
+    --muted:#5f6f66;
+    --line:#FAFAF71f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-font-smoothing:antialiased}
+  body{
+    background:var(--green);
+    color:var(--cream);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.55;
+    padding:64px 24px 96px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",Garamond,serif;font-weight:400}
+  /* ---- header ---- */
+  .brand{display:flex;align-items:baseline;gap:12px;margin-bottom:30px}
+  .lettermark{font-family:Georgia,serif;font-weight:700;font-size:22px;letter-spacing:.5px}
+  .lettermark .dot{color:var(--coral)}
+  .brand .kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--cream-faint)}
+  h1{font-size:38px;line-height:1.12;letter-spacing:.2px;margin-bottom:16px}
+  .lede{font-size:16px;color:var(--cream-dim);max-width:600px}
+  .lede b{color:var(--cream)}
+  /* ---- summary ---- */
+  .summary{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 8px;padding:22px 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sm{flex:1;min-width:96px}
+  .sm .n{font-family:Georgia,serif;font-size:34px;line-height:1}
+  .sm .n.accent{color:var(--coral)}
+  .sm .l{font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--cream-dim);margin-top:8px}
+  .sm.rate{flex:1.6;min-width:150px}
+  .sm.rate .n{font-size:19px;font-family:Georgia,serif;color:var(--cream);line-height:1.3;padding-top:4px}
+  /* ---- ledger ---- */
+  .ledger{margin-top:40px}
+  .call{border-top:1px solid var(--line);padding:26px 0}
+  .call:first-child{border-top:none}
+  .call-head{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+  .issue{font-family:Georgia,serif;font-size:14px;color:var(--cream-faint);letter-spacing:.5px}
+  .badge{display:inline-flex;align-items:center;gap:7px;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;padding:4px 11px 4px 9px;border-radius:20px;border:1px solid var(--line)}
+  .badge .dot{width:9px;height:9px;border-radius:50%}
+  .badge.hit{color:var(--coral);border-color:#FF5A3C55}
+  .badge.hit .dot{background:var(--coral)}
+  .badge.open{color:var(--grey)}
+  .badge.open .dot{background:var(--grey)}
+  .badge.void{color:var(--muted)}
+  .badge.void .dot{background:transparent;border:1px solid var(--muted)}
+  .call.is-void{opacity:.62}
+  .prediction{font-family:Georgia,serif;font-size:20px;line-height:1.4;color:var(--cream)}
+  .call.is-void .prediction{font-style:italic;font-size:17px;color:var(--cream-dim)}
+  .result{font-size:14px;color:var(--cream-dim);margin-top:12px;padding-left:14px;border-left:2px solid var(--coral)}
+  .result b{color:var(--cream);font-weight:600}
+  .meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:16px}
+  .meta div{font-size:12px;color:var(--cream-faint)}
+  .meta .mv{color:var(--cream-dim);font-variant-numeric:tabular-nums}
+  /* ---- footer ---- */
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:12px;color:var(--cream-faint);line-height:1.7}
+  @media(max-width:560px){
+    body{padding:44px 18px 70px}
+    h1{font-size:30px}
+    .prediction{font-size:18px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <span class="lettermark">P<span class="dot">B</span></span>
+    <span class="kicker">Psychedelic Brief</span>
+  </div>
+
+  <h1>The Predictions Ledger</h1>
+  <p class="lede">Every issue carries <b>one falsifiable call</b> — a claim specific enough to be wrong. We publish them here, resolve them in the open, and score <b>hits and misses both</b>. Read the registries, not the press releases.</p>
+
+  <!-- summary -->
+  <div class="summary">
+    <div class="sm"><div class="n">3</div><div class="l">Calls made</div></div>
+    <div class="sm"><div class="n accent">1</div><div class="l">Hit</div></div>
+    <div class="sm"><div class="n">2</div><div class="l">Open</div></div>
+    <div class="sm"><div class="n">0</div><div class="l">Miss</div></div>
+    <div class="sm rate"><div class="n">Hit rate — too early<br><span style="font-size:12px;color:var(--cream-faint)">1 of 3 resolved. Scored once enough close.</span></div></div>
+  </div>
+
+  <!-- ledger -->
+  <div class="ledger">
+
+    <!-- Issue 4 -->
+    <div class="call">
+      <div class="call-head">
+        <span class="issue">Issue 4</span>
+        <span class="badge open"><span class="dot"></span>Open</span>
+      </div>
+      <div class="prediction">Definium's Panorama (Phase 3 GAD, DT120 100µg, with 50µg low-dose unblinding-control arm + EU sites) will show a SMALLER placebo-adjusted effect than its sister trial Voyage (same indication/scale, no low-dose arm). Tests whether the Emerge headline is drug or expectancy.</div>
+      <div class="meta">
+        <div>Made <span class="mv">30 Jun 2026</span></div>
+        <div>Resolve by <span class="mv">both toplines public · guided 2026</span></div>
+      </div>
+    </div>
+
+    <!-- Issue 3 -->
+    <div class="call">
+      <div class="call-head">
+        <span class="issue">Issue 3</span>
+        <span class="badge open"><span class="dot"></span>Open</span>
+      </div>
+      <div class="prediction">AtaiBeckley will report first BPL-003 Phase 3 patient dosed in Q3 2026 (after 30 June, before 30 September).</div>
+      <div class="meta">
+        <div>Made <span class="mv">23 Jun 2026</span></div>
+        <div>Resolve by <span class="mv">30 Sep 2026</span></div>
+      </div>
+    </div>
+
+    <!-- Issue 2 -->
+    <div class="call">
+      <div class="call-head">
+        <span class="issue">Issue 2</span>
+        <span class="badge hit"><span class="dot"></span>Hit</span>
+      </div>
+      <div class="prediction">AtaiBeckley will NOT announce first BPL-003 Phase 3 patient dosed before 30 June 2026. Expects initiation language near the wire; confirmed dosing slips to Q3.</div>
+      <div class="result"><b>Resolved 30 Jun 2026 — hit.</b> No BPL-003 Phase 3 first-patient-dosed release; ClinicalTrials.gov carried no Phase 3 record. Guidance still read "initiation on track for Q2 2026" — initiation, not dosing.</div>
+      <div class="meta">
+        <div>Made <span class="mv">16 Jun 2026</span></div>
+        <div>Resolve by <span class="mv">30 Jun 2026</span></div>
+      </div>
+    </div>
+
+    <!-- Issue 1 -->
+    <div class="call is-void">
+      <div class="call-head">
+        <span class="issue">Issue 1</span>
+        <span class="badge void"><span class="dot"></span>Void</span>
+      </div>
+      <div class="prediction">No call made — "The Call" section not yet established in this issue.</div>
+      <div class="meta">
+        <div>Made <span class="mv">9 Jun 2026</span></div>
+        <div>Resolve by <span class="mv">—</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    One falsifiable call per issue, scored in the issue that follows resolution. A void is logged, not hidden — Issue 1 predates the format. Hit rate is withheld until enough calls resolve to mean something.<br>
+    &ldquo;Date made&rdquo; is the issue's publication date. Ledger current to 1 Jul 2026.
+  </footer>
+
+</div>
+</body>
+</html>
